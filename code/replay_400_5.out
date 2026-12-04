@@ -1,0 +1,5 @@
+d=7 orbit types of supports of size <= 5: {1: 1, 2: 3, 3: 4, 4: 4, 5: 3} total 15 ; all sizes: 17
+d=6: trials 400, restricted != exhaustive 0, smallest face > d-n_+ 0, local search beat exhaustive 0, n_+ histogram {0: 38, 1: 59, 2: 96, 3: 97, 4: 70, 5: 40}, n_+ = 1 and alternating vector not maximal 0
+d=7: trials 400, restricted != exhaustive 0, smallest face > d-n_+ 0, local search beat exhaustive 0, n_+ histogram {0: 34, 2: 168, 4: 165, 6: 33}, 15-type formula != exhaustive 0, copositivity test != exhaustive 0
+d=8: trials 400, restricted != exhaustive 0, smallest face > d-n_+ 0, local search beat exhaustive 0, n_+ histogram {0: 14, 1: 22, 2: 65, 3: 108, 4: 75, 5: 81, 6: 19, 7: 16}, n_+ = 1 and alternating vector not maximal 0
+d=9: trials 400, restricted != exhaustive 0, smallest face > d-n_+ 0, local search beat exhaustive 0, n_+ histogram {0: 6, 2: 92, 4: 189, 6: 97, 8: 16}
